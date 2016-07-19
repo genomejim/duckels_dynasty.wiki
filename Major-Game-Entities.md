@@ -1,0 +1,16 @@
+Dynasties
+-characters
+-cities
+--population
+--gold
+--energy
+--food
+Characters
+--traits
+---health
+---intelligence
+---leadership
+--abilities
+---farming
+---commerce
+---science
